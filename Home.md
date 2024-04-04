@@ -1,1 +1,1 @@
-Welcome to the IT-application-accounting-system-with-statuses wiki!
+I integrated the taiga into the git today.
